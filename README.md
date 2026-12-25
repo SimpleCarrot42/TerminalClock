@@ -1,19 +1,54 @@
-# TerminalClock
-A simple terminal based **TUI clock** with a basic performance monitor, made with psutil and Textual, It displays the systems time in bold and helps you keep an eye on your **RAM** and **CPU** *(This can be easily changed)*. As of the latest update the color of the CPU / RAM percentage changes depending on it's value *(White = < 10 Green = < 40 Orange = < 70 Red = > 70 )*
+<div align="center">
 
-To run the app you need to:
-#### 1. Clone the repository
- - `gh repo clone SimpleCarrot42/TerminalClock`
+# 🕒 TerminalClock
 
-#### 2. Install needed libraries
- - `pip install textual`
- - `pip install psutil`
+**A minimal terminal clock with a live, color-coded CPU and RAM monitor.**
 
-#### 3. Run the app and enjoy!
- - `python clock.py`
-Current release
-<img width="1920" height="1048" alt="Screenshot From 2025-08-29 19-51-14" src="https://github.com/user-attachments/assets/46cdd18c-dd0c-4b0f-a1c4-4f40d4e0ee18" />
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Textual](https://img.shields.io/badge/Textual-TUI-1F2937?style=for-the-badge)
+![psutil](https://img.shields.io/badge/psutil-metrics-2EA043?style=for-the-badge)
+![License](https://img.shields.io/badge/License-MIT-2EA043?style=for-the-badge&logo=opensourceinitiative&logoColor=white)
 
-Old version
-<img width="1920" height="1048" alt="image" src="https://github.com/user-attachments/assets/f45e895d-c156-4b47-9890-5b0b403f923d" />
+</div>
 
+A terminal UI built with [Textual](https://textual.textualize.io/) that shows the current time in large bold digits and keeps an eye on system load.
+
+<p align="center">
+  <img width="1920" height="1048" alt="TerminalClock screenshot" src="https://github.com/user-attachments/assets/46cdd18c-dd0c-4b0f-a1c4-4f40d4e0ee18" />
+</p>
+
+## ✨ Features
+
+- Large live clock (`HH:MM:SS`)
+- CPU and RAM usage percentages, refreshed every second
+- Color-coded load: white under 15%, green under 45%, orange under 85%, red at 85% and above
+- Press `q` to quit
+
+## 🚀 Setup
+
+### 1. Clone the repository
+
+```sh
+git clone https://github.com/SimpleCarrot42/TerminalClock.git
+cd TerminalClock
+```
+
+### 2. Install dependencies
+
+```sh
+pip install textual psutil
+```
+
+### 3. Run it
+
+```sh
+python clock.py
+```
+
+## ⚙️ Customization
+
+The color thresholds live in `color_for_percent()` in `clock.py`; edit the percentages or color names there to match your preferences.
+
+## 📄 License
+
+MIT — see [LICENSE](LICENSE).
