@@ -2,9 +2,9 @@
 
 A minimal terminal clock with a live CPU and RAM monitor, built with [Textual](https://textual.textualize.io/) and [psutil](https://github.com/giampaolo/psutil).
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Textual](https://img.shields.io/badge/Textual-TUI-1F2937?style=flat-square)
-![License](https://img.shields.io/badge/license-MIT-6B7280?style=flat-square)
+![Python](https://img.shields.io/badge/Python-202020?style=flat-square&logo=python&logoColor=white)
+![Textual](https://img.shields.io/badge/Textual-TUI-202020?style=flat-square)
+![License](https://img.shields.io/badge/license-MIT-202020?style=flat-square)
 
 <p align="center">
   <img width="860" alt="TerminalClock screenshot" src="https://github.com/user-attachments/assets/46cdd18c-dd0c-4b0f-a1c4-4f40d4e0ee18" />
